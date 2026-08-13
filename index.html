@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warjen Team — حلول رقمية وبرمجية عصرية</title>
+<meta name="description" content="Warjen Team فريق تقني متخصص في برمجة المواقع، المينيو الإلكتروني، السكريبتات، النمو الرقمي، وكورسات البرمجة والأمن السيبراني.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain-overlay"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===== NAVBAR ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">
+      <img src="logo.png" alt="Warjen Team" class="nav-logo">
+      <span class="nav-brand-text">Warjen <em>Team</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">الرئيسية</a>
+      <a href="#services" class="nav-link">خدماتنا</a>
+      <a href="#why" class="nav-link">لماذا نحن</a>
+      <a href="#contact" class="nav-link">الدعم</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-nav">تواصل معنا</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link">الرئيسية</a>
+  <a href="#services" class="mobile-link">خدماتنا</a>
+  <a href="#why" class="mobile-link">لماذا نحن</a>
+  <a href="#contact" class="mobile-link">الدعم</a>
+  <a href="#contact" class="btn btn-primary mobile-cta">تواصل معنا</a>
+</div>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-inner">
+      <div class="hero-emblem" data-reveal>
+        <svg class="emblem-ring" viewBox="0 0 220 220">
+          <polygon class="emblem-hex" points="110,6 202,58 202,162 110,214 18,162 18,58"/>
+        </svg>
+        <img src="logo.png" alt="شعار Warjen Team" class="hero-logo">
+      </div>
+
+      <p class="hero-eyebrow" data-reveal><span class="dot"></span> WARJEN TEAM — CODE. SECURE. CREATE. ELEVATE.</p>
+
+      <h1 class="hero-title" data-reveal>نحوّل أفكارك الرقمية<br>إلى <span class="text-gradient">واقع</span></h1>
+
+      <p class="hero-desc" data-reveal>
+        حلول رقمية وبرمجية عصرية تساعدك على بناء حضور رقمي احترافي.
+      </p>
+
+      <div class="hero-actions" data-reveal>
+        <a href="#services" class="btn btn-primary">
+          <span>استكشف خدماتنا</span>
+          <i class="fa-solid fa-arrow-left"></i>
+        </a>
+        <a href="#contact" class="btn btn-ghost">تواصل معنا</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" data-reveal>
+      <span>مرر للأسفل</span>
+      <div class="scroll-cue-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section" id="services">
+    <div class="section-inner">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">// الخدمات</p>
+        <h2 class="section-title">خدماتنا</h2>
+        <p class="section-sub">مجموعة متكاملة من الخدمات التقنية المصممة لتنمية مشروعك رقميًا وحمايته.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+          <h3 class="card-title">برمجة مواقع</h3>
+          <p class="card-desc">تصميم وبرمجة مواقع إلكترونية احترافية ومتجاوبة.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3 class="card-title">برمجة مينيو إلكتروني</h3>
+          <p class="card-desc">إنشاء قوائم إلكترونية عصرية وسهلة الاستخدام.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-solid fa-terminal"></i></div>
+          <h3 class="card-title">سكريبتات</h3>
+          <p class="card-desc">تطوير Scripts وحلول برمجية حسب احتياجات المشروع.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-brands fa-instagram"></i></div>
+          <h3 class="card-title">زيادة متابعين Instagram</h3>
+          <p class="card-desc">خدمات لتنمية حسابات Instagram وزيادة الوصول والمتابعين.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="card-title">كورسات برمجة</h3>
+          <p class="card-desc">دورات تعليمية لتعلم البرمجة وتطوير المهارات التقنية.</p>
+        </article>
+
+        <article class="card" data-reveal>
+          <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 class="card-title">كورسات الأمن السيبراني</h3>
+          <p class="card-desc">دورات تعليمية في أساسيات ومجالات الأمن السيبراني.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="section section-alt" id="why">
+    <div class="section-inner">
+      <div class="why-grid">
+
+        <div class="section-head why-head" data-reveal>
+          <p class="eyebrow">// الميزة</p>
+          <h2 class="section-title">لماذا Warjen Team؟</h2>
+          <p class="section-sub">لأننا نبني كل مشروع كأنه واجهتنا الرقمية الخاصة، بدقة واهتمام لا يتكرران.</p>
+        </div>
+
+        <div class="why-list">
+          <div class="why-item" data-reveal>
+            <div class="why-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <div>
+              <h3 class="why-title">تصميم عصري</h3>
+              <p class="why-desc">تصاميم حديثة ومناسبة للهوية الرقمية.</p>
+            </div>
+          </div>
+
+          <div class="why-item" data-reveal>
+            <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+            <div>
+              <h3 class="why-title">جودة عالية</h3>
+              <p class="why-desc">نهتم بالتفاصيل وجودة تنفيذ المشاريع.</p>
+            </div>
+          </div>
+
+          <div class="why-item" data-reveal>
+            <div class="why-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <div>
+              <h3 class="why-title">حلول مبتكرة</h3>
+              <p class="why-desc">نبحث عن حلول تقنية مناسبة لكل مشروع.</p>
+            </div>
+          </div>
+
+          <div class="why-item" data-reveal>
+            <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+            <div>
+              <h3 class="why-title">دعم مستمر</h3>
+              <p class="why-desc">تواصل مباشر وسريع مع العملاء.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="section-inner">
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">// الدعم</p>
+        <h2 class="section-title">تواصل معنا</h2>
+        <p class="section-sub">لديك سؤال أو تحتاج إلى إحدى خدماتنا؟ تواصل معنا وسنكون سعداء بمساعدتك.</p>
+      </div>
+
+      <div class="contact-grid">
+        <article class="contact-card" data-reveal>
+          <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+          <h3 class="contact-title">Instagram</h3>
+          <p class="contact-desc">تابع آخر أعمالنا وعروضنا أولًا بأول عبر حسابنا الرسمي.</p>
+          <a href="https://www.instagram.com/warjen_team?igsi=MWZ0d2MxYTRhMWd4Zw==" target="_blank" rel="noopener" class="btn btn-primary contact-btn">
+            <span>تابعنا على Instagram</span>
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+        </article>
+
+        <article class="contact-card" data-reveal>
+          <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3 class="contact-title">Email</h3>
+          <p class="contact-desc" dir="ltr">warjenteam@gmail.com</p>
+          <a href="mailto:warjenteam@gmail.com" class="btn btn-ghost contact-btn">
+            <span>راسلنا عبر البريد</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Warjen Team" class="footer-logo">
+      <div>
+        <p class="footer-name">Warjen Team</p>
+        <p class="footer-tag">Digital Solutions &amp; Services</p>
+      </div>
+    </div>
+
+    <nav class="footer-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#contact">الدعم</a>
+    </nav>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/warjen_team?igsi=MWZ0d2MxYTRhMWd4Zw==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:warjenteam@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Warjen Team — جميع الحقوق محفوظة</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
